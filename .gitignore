@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.venv/
+venv/
+*.log
+cronometro.json
+config.json
+estado.json
+linha.json
+pendentes.json
+historico.json
+.env
